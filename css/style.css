@@ -632,6 +632,21 @@ img {
     gap: 20px;
 }
 
+img.gallery-item {
+    width: 100%;
+    border-radius: var(--radius);
+    box-shadow: var(--shadow-sm);
+    border: 2px solid transparent;
+    transition: transform .3s ease, box-shadow .3s ease;
+}
+
+img.gallery-item:hover {
+  transform: scale(1.05);
+  border-color: #2563eb;   
+  transform: scale(1.05);
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2);
+}
+
 .gallery-placeholder {
     height: 210px;
     border-radius: var(--radius);
